@@ -1,0 +1,153 @@
+li {
+
+display: inline-block;
+list-style-type: none;
+margin-right: 2%;
+
+}
+
+.medical{
+
+    margin-right: 25%;
+}
+
+.contatos{
+   
+    text-align: center;
+
+}
+
+.contatos img{
+
+width: 50px;
+height: 50px;
+
+}
+
+
+
+.final{
+text-align: center;
+font-size: 15px;
+}
+/* div dos meios de localização*/
+.enderecos{
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+}
+
+/*imagem do google*/
+.google{
+
+height: auto;
+width: 20%;
+
+}
+.googlediv{
+
+text-align: center;
+margin-top: 1%;
+
+}
+/*carrossel de imagens*/
+.carrossel{
+
+text-align: center;
+justify-content: space-around;
+margin-top: 4.5%;
+
+}
+/* .img carrossel{
+
+height: 5%;
+width: auto;
+    
+} */
+
+.carrossel img{
+    width: 30%;
+    height: auto;
+    margin-right: 1%;
+  
+}
+/*botões*/
+.botoes1{
+
+text-align: center;
+
+}
+.botoes1 button{
+
+  background-color: #ffffff;
+  text-align: center;
+  width: 35%;
+  margin-top: 1%;
+  height: 3.8%;
+  box-shadow: none;
+  border-color: #ffffff;
+
+}
+.botoes2{
+
+text-align: center;
+
+    
+}
+.botoes2 button{
+
+    background-color: #ffffff;
+    text-align: center;
+    width: 35%;
+    margin-top: 1%;
+    height: 3.8%;
+    box-shadow: none;
+    border-color: #ffffff;
+  
+  }
+
+.funcionarios{
+
+text-align: center;
+
+}
+
+.funcionarios img{
+
+width: 80%;
+height: auto;
+margin-top: 2%;
+
+
+}
+.logo2{
+
+text-align: center;
+
+}
+.logo2 img{
+
+width: 28%;
+height: auto;
+
+}
+
+span{
+
+display:flex;
+flex-direction: column;
+
+}
+body{
+
+    background-color: rgba(15, 44, 44, 0.075);
+}
+
+.contato, .endereco, .horario{
+
+padding: 5%;
+background-color: #ffffff;
+
+}
